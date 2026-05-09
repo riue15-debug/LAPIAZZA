@@ -25,9 +25,10 @@ Este repositorio es el resultado de un ejercicio de ingeniería de software enfo
 *   **Planificación Estratégica de Versiones:** Estructuración de lanzamientos mediante hitos técnicos.
   
 ## Estructura del Repositorio
-La organización de archivos sigue convenciones profesionales de desarrollo:
 
-```text
+La organización de archivos sigue convenciones profesionales de desarrollo para la gestión de configuración:
+
+```yaml
 LAPIAZZA/
 ├── assets/             # Recursos estáticos (Imágenes, Iconos)
 ├── css/                # Hojas de estilo (Diseño UI/UX)
@@ -38,8 +39,9 @@ LAPIAZZA/
 ## Ejecutar en un servidor local:
 Puedes usar la extensión Live Server en VS Code o Python:
 
-Bash
+```bash
 python -m http.server 8000
+```
 
 ## Guia para clonar el repositorio
 Bash
