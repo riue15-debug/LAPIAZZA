@@ -23,18 +23,6 @@ Este repositorio es el resultado de un ejercicio de ingeniería de software enfo
 *   **Gestión de Configuración:** Control riguroso de versiones y activos de software.
 *   **Documentación Técnica:** Estándares de arquitectura y manuales de despliegue.
 *   **Planificación Estratégica de Versiones:** Estructuración de lanzamientos mediante hitos técnicos.
-  
-## Estructura del Repositorio
-
-La organización de archivos sigue convenciones profesionales de desarrollo para la gestión de configuración:
-
-```yaml
-LAPIAZZA/
-├── assets/             # Recursos estáticos (Imágenes, Iconos)
-├── css/                # Hojas de estilo (Diseño UI/UX)
-├── js/                 # Lógica de negocio y scripts del sistema
-└── index.html          # Punto de entrada principal del sistema
-```
 
 ## Ejecutar en un servidor local:
 Puedes usar la extensión Live Server en VS Code o Python:
