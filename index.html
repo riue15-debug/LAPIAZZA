@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Piazza — Restaurante</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">🍽</span>
+        <div>
+          <h1>La Piazza</h1>
+          <p>Cocina mediterránea</p>
+        </div>
+      </div>
+      <button class="cart-toggle" id="cartToggle" aria-label="Ver carrito">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MAIN LAYOUT -->
+  <main class="main-layout">
+
+    <!-- LEFT: MENU -->
+    <section class="menu-section">
+
+      <!-- Search + Filter -->
+      <div class="controls">
+        <div class="search-wrapper">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="searchInput" placeholder="Buscar plato..." autocomplete="off" />
+        </div>
+        <div class="category-filters" id="categoryFilters">
+          <button class="filter-btn active" data-cat="todos">Todos</button>
+          <button class="filter-btn" data-cat="entradas">Entradas</button>
+          <button class="filter-btn" data-cat="platos">Platos Fuertes</button>
+          <button class="filter-btn" data-cat="bebidas">Bebidas</button>
+          <button class="filter-btn" data-cat="postres">Postres</button>
+        </div>
+      </div>
+
+      <!-- Menu Grid -->
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <!-- RIGHT: CART PANEL -->
+    <aside class="cart-panel" id="cartPanel">
+      <div class="cart-header">
+        <h2>Tu Pedido</h2>
+        <button class="close-cart" id="closeCart" aria-label="Cerrar carrito">✕</button>
+      </div>
+
+      <div class="cart-items" id="cartItems">
+        <div class="cart-empty" id="cartEmpty">
+          <span>🍽</span>
+          <p>Tu pedido está vacío</p>
+          <small>Agrega platos del menú</small>
+        </div>
+      </div>
+
+      <div class="cart-footer" id="cartFooter" style="display:none">
+        <div class="cart-total-row">
+          <span>Subtotal</span>
+          <span id="subtotal">$0</span>
+        </div>
+        <div class="cart-total-row cart-total-row--tax">
+          <span>IVA (19%)</span>
+          <span id="taxAmount">$0</span>
+        </div>
+        <div class="cart-total-row cart-total-row--total">
+          <span>Total</span>
+          <span id="grandTotal">$0</span>
+        </div>
+
+        <!-- Customer Form -->
+        <div class="customer-form">
+          <h3>Datos del cliente</h3>
+          <input type="text" id="customerName" placeholder="Nombre del cliente" maxlength="60" />
+          <div class="table-delivery">
+            <label class="radio-label">
+              <input type="radio" name="orderType" value="mesa" checked id="radioMesa" /> Mesa
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="orderType" value="domicilio" id="radioDomicilio" /> Domicilio
+            </label>
+          </div>
+          <input type="text" id="tableOrAddress" placeholder="N° de mesa" maxlength="80" />
+          <textarea id="orderNotes" placeholder="Notas adicionales (opcional)" rows="2"></textarea>
+        </div>
+
+        <button class="btn-confirm" id="btnConfirm">Confirmar Pedido →</button>
+        <button class="btn-clear" id="btnClear">Limpiar carrito</button>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- OVERLAY (mobile) -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- ORDER SUCCESS MODAL -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" id="orderModal">
+      <div class="modal-check">✔</div>
+      <h2>¡Pedido Confirmado!</h2>
+      <div class="modal-summary" id="modalSummary"></div>
+      <button class="btn-confirm" id="btnCloseModal">Nuevo Pedido</button>
+    </div>
+  </div>
+
+  <!-- ORDERS HISTORY (floating button) -->
+  <button class="history-btn" id="historyBtn" title="Historial de pedidos">📋</button>
+
+  <!-- HISTORY MODAL -->
+  <div class="modal-backdrop" id="historyBackdrop">
+    <div class="modal modal--history" id="historyModal">
+      <div class="modal-top-row">
+        <h2>Historial de Pedidos</h2>
+        <button class="close-cart" id="closeHistory">✕</button>
+      </div>
+      <div class="history-list" id="historyList"></div>
+      <button class="btn-clear" id="btnClearHistory">Borrar historial</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
