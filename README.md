@@ -23,8 +23,8 @@ Este repositorio es el resultado de un ejercicio de ingeniería de software enfo
 *   **Gestión de Configuración:** Control riguroso de versiones y activos de software.
 *   **Documentación Técnica:** Estándares de arquitectura y manuales de despliegue.
 *   **Planificación Estratégica de Versiones:** Estructuración de lanzamientos mediante hitos técnicos.
-
-##  Estructura del Repositorio
+  
+## Estructura del Repositorio
 La organización de archivos sigue convenciones profesionales de desarrollo:
 
 ```text
@@ -32,16 +32,8 @@ LAPIAZZA/
 ├── assets/             # Recursos estáticos (Imágenes, Iconos)
 ├── css/                # Hojas de estilo (Diseño UI/UX)
 ├── js/                 # Lógica de negocio y scripts del sistema
-├── docs/               # Manuales técnicos y diagramas de base de datos
-├── index.html          # Punto de entrada principal del sistema
-└── README.md           # Documentación técnica de la línea base
-
-## Guia para clonar el repositorio
-Bash
-git clone [https://github.com/riue15-debug/LAPIAZZA.git](https://github.com/riue15-debug/LAPIAZZA.git)
-**Navegar al directorio:**
-   ```bash
-   cd LAPIAZZA
+└── index.html          # Punto de entrada principal del sistema
+```
 
 ## Ejecutar en un servidor local:
 Puedes usar la extensión Live Server en VS Code o Python:
@@ -49,6 +41,15 @@ Puedes usar la extensión Live Server en VS Code o Python:
 Bash
 python -m http.server 8000
 
+## Guia para clonar el repositorio
+Bash
+git clone [https://github.com/riue15-debug/LAPIAZZA.git](https://github.com/riue15-debug/LAPIAZZA.git)
 
+**Navegar al directorio:**
+   ```bash
+   cd LAPIAZZA
+   ```
 ##  Soporte y Contacto
 Para reportar fallos (bugs) o solicitar nuevas funcionalidades, por favor abre un **Issue** en este repositorio o contacta al equipo de desarrollo a través del portal oficial.
+
+
